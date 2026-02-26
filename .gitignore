@@ -1,0 +1,15 @@
+wiki_clean.txt
+GPT_token.json
+bpe_merges.json
+wikiextractor
+GPT2/enwiki-latest-pages-articles-multistream.xml.bz2
+
+*.pth
+bpe_corpus_basic.txt
+gpt2_48.pth
+
+wiki_data
+
+__pycache__/
+*.pyc
+.vscode/
